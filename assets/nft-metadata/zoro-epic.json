@@ -1,0 +1,56 @@
+{
+  "name": "Roronoa Zoro - Three Sword Style",
+  "description": "The master swordsman of the Straw Hat Pirates, wielding three legendary swords with unmatched skill and determination to become the world's greatest swordsman.",
+  "image": "ipfs://QmZoroHash", 
+  "attributes": [
+    {
+      "trait_type": "Role",
+      "value": "Swordsman"
+    },
+    {
+      "trait_type": "Rarity", 
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Power",
+      "value": 95
+    },
+    {
+      "trait_type": "Defense",
+      "value": 85
+    },
+    {
+      "trait_type": "Speed", 
+      "value": 85
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Santoryu: Three Thousand Worlds"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "East Blue"
+    },
+    {
+      "trait_type": "Swords",
+      "value": "Enma, Sandai Kitetsu, Wado Ichimonji"
+    },
+    {
+      "trait_type": "Bounty",
+      "value": "1111000000"
+    }
+  ],
+  "properties": {
+    "category": "crew_member",
+    "creators": [
+      {
+        "address": "addr1...",
+        "share": 100
+      }
+    ]
+  },
+  "collection": {
+    "name": "StrawHat Crew", 
+    "family": "StrawHatCardano"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "strawhat-cardano",
+  "version": "1.0.0",
+  "description": "IndiaCodex2025 HACKATHON PROJECT - A Straw Hat Pirates themed Cardano blockchain game",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "start": "node backend/server.js",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm start",
+    "build": "npm run frontend:build && npm run backend:build",
+    "frontend:build": "cd frontend && npm run build",
+    "backend:build": "cd backend && npm run build",
+    "test": "npm run backend:test && npm run frontend:test",
+    "backend:test": "cd backend && npm test",
+    "frontend:test": "cd frontend && npm test",
+    "contracts:build": "cd contracts && npm run build",
+    "contracts:deploy": "cd contracts && npm run deploy",
+    "setup": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../contracts && npm install"
+  },
+  "keywords": [
+    "cardano",
+    "blockchain",
+    "nft",
+    "gaming",
+    "hackathon",
+    "indiacodex2025",
+    "onepiece",
+    "strawhat"
+  ],
+  "author": "Mohammad Raheem",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohammadraheem786/StrawHatCardano.git"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
