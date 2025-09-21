@@ -1,0 +1,56 @@
+{
+  "name": "Captain Monkey D. Luffy",
+  "description": "The legendary captain of the Straw Hat Pirates, with the power of the Gum-Gum fruit and an unbreakable will to become the Pirate King.",
+  "image": "ipfs://QmLuffyHash",
+  "attributes": [
+    {
+      "trait_type": "Role",
+      "value": "Captain"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Power",
+      "value": 98
+    },
+    {
+      "trait_type": "Defense", 
+      "value": 80
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Gear Fifth"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "East Blue"
+    },
+    {
+      "trait_type": "Devil Fruit",
+      "value": "Gomu Gomu no Mi"
+    },
+    {
+      "trait_type": "Bounty",
+      "value": "3000000000"
+    }
+  ],
+  "properties": {
+    "category": "crew_member",
+    "creators": [
+      {
+        "address": "addr1...",
+        "share": 100
+      }
+    ]
+  },
+  "collection": {
+    "name": "StrawHat Crew",
+    "family": "StrawHatCardano"
+  }
+}

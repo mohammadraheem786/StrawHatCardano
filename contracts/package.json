@@ -1,0 +1,23 @@
+{
+  "name": "strawhat-cardano-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for StrawHatCardano - IndiaCodex2025 Hackathon Project",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Building smart contracts...' && echo 'Contract compilation would happen here'",
+    "deploy": "echo 'Deploying contracts to Cardano testnet...'",
+    "test": "echo 'Running contract tests...'"
+  },
+  "keywords": [
+    "cardano",
+    "plutus",
+    "smart-contracts",
+    "hackathon",
+    "indiacodex2025"
+  ],
+  "author": "Mohammad Raheem",
+  "license": "MIT",
+  "devDependencies": {
+    "@emurgo/cardano-serialization-lib-nodejs": "^11.4.0"
+  }
+}
